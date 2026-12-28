@@ -54,3 +54,49 @@ Size: 116666
 MD5sum: 8315d9cfded6c379c97457d08e6e8a1c
 SHA256: d7c5cf4950fb9d9151a61372036f463bb2d6a7b6a356e72eb2f2a13c9538172c
 
+Package: com.25mao.wcplugins.rootlesss
+Description: 微信插件管理
+ * 收纳第三方微信插件
+ * 位于微信右下角“我”-“插件”
+ * 部分微信插件不支持收纳
+ * 最后更新日期 2026.09.01
+Version: 0.1-7
+Priority: optional
+Section: 微信插件
+Maintainer: admin@25mao.com
+Depends: firmware (>= 5.0)
+Architecture: iphoneos-arm64
+Name: 微信插件管理
+Author: Mao
+Sponsor: admin@25mao.com
+Replaces: com.25mao.wcplugins.rootless
+Provides: com.25mao.wcplugins.rootless
+Conflicts: com.25mao.wcplugins.rootless
+Filename: ./debs/com.25mao.wcplugins.rootlesss_0.1-7_iphoneos-arm64.deb
+Size: 15284
+MD5sum: 5732922cf4663b60e4cc27598a956f04
+SHA256: 44dfb020fceb1421f31b9d56b94d56d499511218f9da912c1c125ebe8afb33fb
+
+Package: com.25mao.wcplugins.rootlesss
+Description: 微信插件管理
+ * 收纳第三方微信插件
+ * 位于微信右下角“我”-“插件”
+ * 部分微信插件不支持收纳
+ * 最后更新日期 2026.09.01
+Version: 0.1-7
+Priority: optional
+Section: 微信插件
+Maintainer: admin@25mao.com
+Depends: firmware (>= 5.0)
+Architecture: iphoneos-arm64e
+Name: 微信插件管理
+Author: Mao
+Sponsor: admin@25mao.com
+Replaces: com.25mao.wcplugins.rootless
+Provides: com.25mao.wcplugins.rootless
+Conflicts: com.25mao.wcplugins.rootless
+Filename: ./debs/com.25mao.wcplugins.rootlesss_0.1-7_iphoneos-arm64e.deb
+Size: 15252
+MD5sum: 4d8ca282c025a4b58156fb6e115f0a51
+SHA256: a4aefc81867f7913a7f9a43ca3604c76b61c4edcb97cf8c020ed3aab795c3473
+
