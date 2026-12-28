@@ -198,3 +198,63 @@ Size: 684280
 MD5sum: ada098a4bddd18e466be2a510b5e0193
 SHA256: a70c3ff88e62c9d4b4ba35b8d6bc00b7e56d3cd2493324f680d6d36bd38536ae
 
+Author: ren7995 & SINI
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Description: 适用于iOS 13-16的主屏幕布局编辑器，基于开源修改编译的中文版，去掉了Alderis Color Picker依赖，编译支持roothide。
+Maintainer: ren7995 & SINI
+Name: Atria(rootless)
+Package: com.sini921.atria
+Section: 系统插件
+Architecture: iphoneos-arm64
+Version: 1.4.1-8
+Installed-Size: 1008
+Filename: ./debs/com.sini921.atria_1.4.1-8_iphoneos-arm64.deb
+Size: 215490
+MD5sum: ce1bb83de73b8c744d5920c49abf7734
+SHA256: d2b726933dfa90233bdb4eea36fbeccbd38e59aefaa42573ad4def1977b19187
+
+Author: ren7995 & SINI
+Depends: firmware (>= 13.0), mobilesubstrate, preferenceloader
+Description: 适用于iOS 13-16的主屏幕布局编辑器，基于开源修改编译的中文版，去掉了Alderis Color Picker依赖，编译支持roothide。
+Maintainer: ren7995 & SINI
+Name: Atria(roothide)
+Package: com.sini921.atria
+Section: 系统插件
+Architecture: iphoneos-arm64e
+Version: 1.4.1-8
+Installed-Size: 992
+Filename: ./debs/com.sini921.atria_1.4.1-8_iphoneos-arm64e.deb
+Size: 214856
+MD5sum: 46afb2d581d661cb77b9ff3af82b5c43
+SHA256: b3fb84ece08083f186bffad43e3c27e927e2e99c20ed5b5552ad69d41b419b32
+
+Package: com.be-huge.floating-view
+Name: FV分屏免激活版
+Description: 分屏，不必太复杂，一切从简即可。
+Maintainer: be-huge
+Author: be-huge
+Section: 系统插件
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Architecture: iphoneos-arm64
+Version: 1.6.0-6
+Installed-Size: 3360
+Filename: ./debs/com.be-huge.floating-view_1.6.0-6_iphoneos-arm64.deb
+Size: 660406
+MD5sum: a774c77e600cb1ee10fec4ed869fed0a
+SHA256: bbe20f020548b6e9033a6ff8d9824f1b3d6cc7329f3e4d3d77d39bbc917d20c7
+
+Package: com.be-huge.floating-view
+Name: FV分屏免激活版
+Description: 分屏，不必太复杂，一切从简即可。
+Maintainer: be-huge
+Author: be-huge
+Section: 系统插件
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
+Architecture: iphoneos-arm64e
+Version: 1.6.0-6.1
+Installed-Size: 3324
+Filename: ./debs/com.be-huge.floating-view_1.6.0-6.1_iphoneos-arm64e.deb
+Size: 728840
+MD5sum: 5eaf85af27c1d824e1aa73920fbd4ec8
+SHA256: 76c5464e6c404d0b14189f7963467091989c6bb259bf423c7701a299f157312e
+
