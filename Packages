@@ -258,3 +258,36 @@ Size: 728840
 MD5sum: 5eaf85af27c1d824e1aa73920fbd4ec8
 SHA256: 76c5464e6c404d0b14189f7963467091989c6bb259bf423c7701a299f157312e
 
+Package: com.doimty.promotion
+Name: 120hz
+Author: doimty
+Description: 把系统刷新率稳定在120hz 没有设置项安装即生效
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Maintainer: doimty
+Section: 系统插件
+Architecture: iphoneos-arm64
+Version: 1.0.15-1
+Installed-Size: 240
+Filename: ./debs/com.doimty.promotion_1.0.15-1_iphoneos-arm64.deb
+Size: 32304
+MD5sum: f6bd8f710d434052a01ddf0111dbb099
+SHA256: eaa9bf8d5d4527e05b1b9cb3c5dc2d21fe4bc8facc8b6f364c09a429314920da
+
+Package: com.doimty.promotion
+Name: 120hz
+Author: doimty
+Description: 把系统刷新率稳定在120hz 没有设置项安装即生效
+Depends: firmware (>= 15.0), mobilesubstrate
+Conflicts: cn.zqbb.fix120hz, cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Maintainer: doimty
+Section: 系统插件
+Architecture: iphoneos-arm64e
+Version: 1.0.15-1
+Installed-Size: 112
+Tag: supports::roothide
+Filename: ./debs/com.doimty.promotion_1.0.15-1_iphoneos-arm64e.deb
+Size: 22616
+MD5sum: 8c2966ccbbc9fd247bb0525ad986bfa6
+SHA256: 9ba6c3aed6ecdee0171ef8ecf4ce0d48f2f438dfd6fe2341f164864d2cc8c4c6
+
