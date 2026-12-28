@@ -1,0 +1,8 @@
+Origin: LeoFang
+Label: LeoFang
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: LeoFang的私人越狱源
