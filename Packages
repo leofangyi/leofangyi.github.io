@@ -9,7 +9,7 @@ Name: 设置插件置顶
 Conflicts: preferenceloader, preferenceloader.rootless, preferenceloader.rootless.top
 Replaces: preferenceloader, preferenceloader.rootless, preferenceloader.rootless.top
 Provides: preferenceloader (= 2.2.6), preferenceloader.rootless, preferenceloader.rootless.top
-Section: 依赖
+Section: 系统插件
 Installed-Size: 337
 Filename: ./debs/preferenceloader.rootless.tops_2.2.6.6_iphoneos-arm64.deb
 Size: 16112
