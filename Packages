@@ -291,3 +291,42 @@ Size: 22616
 MD5sum: 8c2966ccbbc9fd247bb0525ad986bfa6
 SHA256: 9ba6c3aed6ecdee0171ef8ecf4ce0d48f2f438dfd6fe2341f164864d2cc8c4c6
 
+Package: com.iosdump.appdatas
+Name: AppData
+Description: 桌面图标增强插件
+ * 由 iosdump 汉化修改
+ * 桌面图标向上滑动或长按激活
+ * View & Manage Applications Data from your Home Screen
+Section: 系统插件
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Author: iosdump
+Maintainer: iosdump
+Architecture: iphoneos-arm64
+Version: 2.7.1
+Installed-Size: 3772
+Conflicts: com.netskao.appdata, byg.iosios.net.appdata-rootless, com.dao.appdata, com.netskao.appdatas, com.iosdump.appdata
+Filename: ./debs/com.iosdump.appdatas_2.7.1_iphoneos-arm64.deb
+Size: 1718220
+MD5sum: bb6900ffb06cc5995dcda5d97abb0b2c
+SHA256: d38778fb74f53710d3b32154655877954f68cdcbb510ac02de4e5c7bf660570a
+
+Package: com.iosdump.appdatas
+Name: AppData
+Description: 桌面图标增强插件
+ * 由 iosdump 汉化修改
+ * 桌面图标向上滑动或长按激活
+ * View & Manage Applications Data from your Home Screen
+Section: 系统插件
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Author: iosdump
+Maintainer: iosdump
+Architecture: iphoneos-arm64e
+Version: 2.7.1
+Installed-Size: 3772
+Conflicts: com.netskao.appdata, byg.iosios.net.appdata-rootless, com.dao.appdata, com.netskao.appdatas, com.iosdump.appdata
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: ./debs/com.iosdump.appdatas_2.7.1_iphoneos-arm64e.deb
+Size: 3947236
+MD5sum: f22a66fd024a0adb72b1ea7cf611ca7c
+SHA256: 8980d559dcdb136c8267456ee0b446cd7a250f592ba449520f5bca57d13455ba
+
