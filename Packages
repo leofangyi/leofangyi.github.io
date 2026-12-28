@@ -1,0 +1,18 @@
+Package: preferenceloader.rootless.tops
+Description: 越狱依赖 PreferenceLoader
+ * 系统设置内插件选项置顶
+Version: 2.2.6.6
+Maintainer: zp,Dustin Howett
+Author: Dustin Howett
+Architecture: iphoneos-arm64
+Name: 设置插件置顶
+Conflicts: preferenceloader, preferenceloader.rootless, preferenceloader.rootless.top
+Replaces: preferenceloader, preferenceloader.rootless, preferenceloader.rootless.top
+Provides: preferenceloader (= 2.2.6), preferenceloader.rootless, preferenceloader.rootless.top
+Section: 依赖
+Installed-Size: 337
+Filename: ./debs/preferenceloader.rootless.tops_2.2.6.6_iphoneos-arm64.deb
+Size: 16112
+MD5sum: 1ea2efd4fde0a4f5b480a5e3617cc3ff
+SHA256: 6cd8e7781c057852878a1e8766f16d7e0f4d24152691b067679295df5d85b0fe
+
