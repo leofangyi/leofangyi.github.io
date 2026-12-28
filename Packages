@@ -100,3 +100,101 @@ Size: 15252
 MD5sum: 4d8ca282c025a4b58156fb6e115f0a51
 SHA256: a4aefc81867f7913a7f9a43ca3604c76b61c4edcb97cf8c020ed3aab795c3473
 
+Package: com.wkk.eneko
+Name: Eneko
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Description: 使用自定义视频为锁屏与桌面壁纸。
+Maintainer: Traurige & SINI
+Author: Traurige & SINI
+Section: 系统插件
+Architecture: iphoneos-arm64
+Version: 1.4-5
+Installed-Size: 644
+Filename: ./debs/com.wkk.eneko_1.4-5_iphoneos-arm64.deb
+Size: 210564
+MD5sum: 1a01f65b9059ab94c4ff28e08a01a227
+SHA256: 829f86802247f5049255e1d7be15cf3c13edad4cffdc4859aaa1ad98cc03ea45
+
+Package: com.wkk.eneko
+Name: Eneko
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Description: 使用自定义视频为锁屏与桌面壁纸。
+Maintainer: Traurige & SINI
+Author: Traurige & SINI
+Section: 系统插件
+Architecture: iphoneos-arm64e
+Version: 1.4-5
+Installed-Size: 628
+Filename: ./debs/com.wkk.eneko_1.4-5_iphoneos-arm64e.deb
+Size: 208492
+MD5sum: 5334b7e34a9917b1daaeef327d3ee094
+SHA256: f29ea5abf45d9e67bea851c1a23cd4bd933dc038b42d2faa6ba3d14bfa29e60a
+
+Package: com.iosdump.shellx
+Name: SHELLX
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Maintainer: iosdump
+Author: iosdump
+Section: 系统插件
+Architecture: iphoneos-arm64
+Version: 11.3
+Installed-Size: 11532
+Filename: ./debs/com.iosdump.shellx_11.3_iphoneos-arm64.deb
+Size: 2603250
+MD5sum: a0d5e4b5bb2890c55a467e3a46ffb811
+SHA256: f0393b423ea01e41bceac7605a41dc93c2784543d122fd031e11474fd1a30df3
+
+Package: com.iosdump.shellx
+Name: SHELLX
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Maintainer: iosdump
+Author: iosdump
+Section: 系统插件
+Architecture: iphoneos-arm64e
+Version: 11.3
+Installed-Size: 11452
+Filename: ./debs/com.iosdump.shellx_11.3_iphoneos-arm64e.deb
+Size: 2601682
+MD5sum: c14de81eb5cf7f44755593ef720ba6cb
+SHA256: fb2786df0c7f094fb0b2f147832ace0276a9fce5256aac224bbfcf325b487398
+
+Package: codes.aurora.kayokos
+Name: Kayoko 剪切板
+Description: iOS 剪切板插件
+ * 功能丰富的剪切板管理器
+ * 基于「乌龙工作室」版本进行修改
+Maintainer: mlgm
+Author: mlgm
+Section: 系统插件
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Architecture: iphoneos-arm64
+Version: 4.8.1
+Installed-Size: 3156
+Conflicts: codes.aurora.kayoko, com.dao.kayoko, byg.iosios.net.kayoko, xyz.cypwn.kayoko,com.mlgm.kayoko
+Filename: ./debs/codes.aurora.kayokos_4.8.1_iphoneos-arm64.deb
+Size: 690392
+MD5sum: 055ad16b68a2bd6eb1bdb6fa0f2c9596
+SHA256: f8054b5975d9a7f8d2046971f6f15f89cfa9208a22626fbfc6b5005aee63e210
+
+Package: codes.aurora.kayokos
+Name: Kayoko 剪切板
+Description: iOS 剪切板插件
+ * 功能丰富的剪切板管理器
+ * 基于「乌龙工作室」版本进行修改
+Maintainer: mlgm
+Author: mlgm
+Section: 系统插件
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.libsandy
+Architecture: iphoneos-arm64e
+Version: 4.8.1
+Installed-Size: 3156
+Conflicts: codes.aurora.kayoko, com.dao.kayoko, byg.iosios.net.kayoko, xyz.cypwn.kayoko,com.mlgm.kayoko
+Filename: ./debs/codes.aurora.kayokos_4.8.1_iphoneos-arm64e.deb
+Size: 684280
+MD5sum: ada098a4bddd18e466be2a510b5e0193
+SHA256: a70c3ff88e62c9d4b4ba35b8d6bc00b7e56d3cd2493324f680d6d36bd38536ae
+
