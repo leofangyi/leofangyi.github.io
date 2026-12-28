@@ -16,3 +16,41 @@ Size: 16112
 MD5sum: 1ea2efd4fde0a4f5b480a5e3617cc3ff
 SHA256: 6cd8e7781c057852878a1e8766f16d7e0f4d24152691b067679295df5d85b0fe
 
+Package: com.doimty.insulation
+Name: 去除系统温控
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: 系统插件
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 968
+Filename: ./debs/com.doimty.insulation_1.0.0_iphoneos-arm64.deb
+Size: 119454
+MD5sum: 52ac25269fc6d077b5e4c4e004e379a6
+SHA256: 0bb06b614a2d49c3eabc9f63f2a9b79464d0c038edd3c15103820e06d9c1266b
+
+Package: com.doimty.insulation
+Name: 去除系统温控
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Maintainer: doimty
+Author: be-huge & doimty
+Section: 系统插件
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Provides: com.be-huge.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 968
+Filename: ./debs/com.doimty.insulation_1.0.0_iphoneos-arm64e.deb
+Size: 116666
+MD5sum: 8315d9cfded6c379c97457d08e6e8a1c
+SHA256: d7c5cf4950fb9d9151a61372036f463bb2d6a7b6a356e72eb2f2a13c9538172c
+
