@@ -245,18 +245,18 @@ SHA256: bbe20f020548b6e9033a6ff8d9824f1b3d6cc7329f3e4d3d77d39bbc917d20c7
 
 Package: com.be-huge.floating-view
 Name: FV分屏免激活版
-Description: 分屏，不必太复杂，一切从简即可。
+Description: 分屏，不必太复杂，一切从简即可。修复版：修复悬浮窗注册后台切换器导致SpringBoard崩溃进安全模式
 Maintainer: be-huge
 Author: be-huge
 Section: 系统插件
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Architecture: iphoneos-arm64e
-Version: 1.6.0-6.1
+Version: 1.6.0-6.4
 Installed-Size: 3324
-Filename: ./debs/FV分屏免激活版_1.6.0-6.1_iphoneos-arm64e.deb
-Size: 728840
-MD5sum: 5eaf85af27c1d824e1aa73920fbd4ec8
-SHA256: 76c5464e6c404d0b14189f7963467091989c6bb259bf423c7701a299f157312e
+Filename: ./debs/FV分屏免激活版_1.6.0-6.4_iphoneos-arm64e.deb
+Size: 729986
+MD5sum: a993c8b6d8b844e5d6e5a43154cf5d34
+SHA256: 0201d785ea31a184f2b0f2fc558e922050ec9fba9d4b488dbdfc9aa0700f0525
 
 Package: com.doimty.promotion
 Name: 120hz
