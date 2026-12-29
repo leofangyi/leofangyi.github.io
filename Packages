@@ -150,17 +150,17 @@ Package: com.iosdump.shellx
 Name: SHELLX
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
 Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
-Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱。修复版：修复与Kayoko双重hook键盘方法导致App点输入框闪退
 Maintainer: iosdump
 Author: iosdump
 Section: 系统插件
 Architecture: iphoneos-arm64e
-Version: 11.3
+Version: 11.3-1
 Installed-Size: 11452
-Filename: ./debs/SHELLX_11.3_iphoneos-arm64e.deb
-Size: 2601682
-MD5sum: c14de81eb5cf7f44755593ef720ba6cb
-SHA256: fb2786df0c7f094fb0b2f147832ace0276a9fce5256aac224bbfcf325b487398
+Filename: ./debs/SHELLX_11.3-1_iphoneos-arm64e.deb
+Size: 2981152
+MD5sum: e7d84b5daefead5b452d72103e1affc3
+SHA256: 3a206805ad8776af5da5504f6c36d6c0191e43c6b6f127c1b5692253df336533
 
 Package: codes.aurora.kayokos
 Name: Kayoko 剪切板
