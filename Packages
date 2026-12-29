@@ -251,12 +251,12 @@ Author: be-huge
 Section: 系统插件
 Depends: dev.theos.orion (>= 1.0.0), firmware (>= 12.2)
 Architecture: iphoneos-arm64e
-Version: 1.6.0-6.4
+Version: 1.6.0-6.6
 Installed-Size: 3324
-Filename: ./debs/FV分屏免激活版_1.6.0-6.4_iphoneos-arm64e.deb
-Size: 729986
-MD5sum: a993c8b6d8b844e5d6e5a43154cf5d34
-SHA256: 0201d785ea31a184f2b0f2fc558e922050ec9fba9d4b488dbdfc9aa0700f0525
+Filename: ./debs/FV分屏免激活版_1.6.0-6.6_iphoneos-arm64e.deb
+Size: 729984
+MD5sum: 8e8182fdc84b10c8e4b19e0907fcc9d7
+SHA256: 2fa6aec6c9ddb9d79c36cee08a35e1c2fee0a3c1af645bb0b2915c2996f2bbec
 
 Package: com.doimty.promotion
 Name: 120hz
