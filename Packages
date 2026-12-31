@@ -360,3 +360,19 @@ Filename: ./debs/SHELLX_12.0_iphoneos-arm64e.deb
 Size: 3057438
 MD5sum: d15d781cefbdf7005a71085f89065483
 SHA256: d00b953b768ec95e2d032721ab8f819fdc87f66b8331126780f4c847911626fb
+
+Package: com.iosdump.shellx
+Name: SHELLX
+Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport
+Conflicts: com.jontelang.snapper3, byg.iosios.net.snapper3, com.jontelang.snapper, com.jontelang.snapper2.packix, xyz.cypwn.snapperfr33, com.crctdd.sbtrim
+Description: 支持录屏/截图套壳，水印以及区域截图、长截图、Ai问答、快捷手势等，兼容iOS14-17所有越狱。修复版：修复与Kayoko双重hook键盘方法导致App点输入框闪退
+Maintainer: iosdump
+Author: iosdump
+Section: 系统插件
+Architecture: iphoneos-arm64e
+Version: 12.0-1
+Installed-Size: 11756
+Filename: ./debs/SHELLX_12.0-1_iphoneos-arm64e.deb
+Size: 3608500
+MD5sum: 38f53bf3339491fbc9b4d645da6c0e06
+SHA256: e4b515ed79d5b7a963f01c349708892721ac24e5a28b551b4329e694c4cf3410
